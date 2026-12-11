@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-champagne: #C7A45B;
+  --color-warm-gold: #B18A42;
+  --color-ivory: #FAF7EF;
+  --color-cream: #F5F0E5;
+  --color-light-gold: #E8D5A8;
+  --color-deep-gold: #73552D;
+  --color-warm-gray: #8C877D;
+  --color-ink: #282622;
+
+  --font-serif: "Noto Serif SC", "Cormorant Garamond", "Songti SC", Georgia, serif;
+  --font-sans: "Noto Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+  --font-display: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF7EF;
+    color: #282622;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #FAF7EF;
+    color: #282622;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif-brand {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.gold-shimmer-card {
+  background: linear-gradient(135deg, #EAD9B2 0%, #DFC68F 42%, #D4B472 72%, #E5CF9B 100%);
+}
+
+.gold-button-gradient {
+  background: linear-gradient(180deg, #CDAE68 0%, #B89347 100%);
+}
+
+.gold-button-gradient:hover {
+  background: linear-gradient(180deg, #D5B874 0%, #A98339 100%);
+}
+
+.ivory-glass {
+  background: rgba(250, 247, 239, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.silk-card-shadow {
+  box-shadow: 0 6px 24px -6px rgba(115, 85, 45, 0.08), 0 1px 3px rgba(115, 85, 45, 0.04);
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 8px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

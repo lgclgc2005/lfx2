@@ -1,0 +1,6 @@
+{
+  "name": "老凤祥 AI 时代品牌官方网站",
+  "description": "百年东方珠宝品牌老凤祥（LAO FENG XIANG）数字化官方门户，融合珠宝臻选、百年传承、非遗匠心工艺、AI智能珠宝顾问、尊享售后服务、会员中心与全国门店查询。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
